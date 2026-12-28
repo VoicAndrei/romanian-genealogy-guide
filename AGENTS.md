@@ -1,5 +1,7 @@
 # Research protocol
 
+Start with [Sources and search outcomes](SOURCES.md) to choose a collection and check its limits.
+
 Read [scope](README.md). Practice on [the case](exercise.md) before handling private data.
 
 - Ask one testable question, such as which birth belongs to the adult in a marriage act. Assign separate candidate IDs. Define a disqualifier before searching.

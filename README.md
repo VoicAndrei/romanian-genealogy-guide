@@ -1,5 +1,7 @@
 # Romanian genealogy in civil registers
 
+Start with [Sources and search outcomes](SOURCES.md) to choose a collection and check its limits.
+
 How do you tell which of two people with the same name survived to marry? Start with the margin of the birth act. A reference there can lead to a death act, and a later child can carry the same name.
 
 This field guide draws on Romanian and Hungarian-language register searches, especially in Transylvania. Coverage varies by place and period. It does not assume one national start date, language or registration system.
@@ -12,5 +14,3 @@ This field guide draws on Romanian and Hungarian-language register searches, esp
 Agents should start with [AGENTS.md](AGENTS.md). Keep research files outside this directory.
 
 **Evidence key** — Field notes describe outcomes reported in research sessions. They have not been independently checked against private scans. Public references support specific background facts. Procedures are recommendations. All practice records are invented.
-
-Draft for review. Choose a license before public distribution.
